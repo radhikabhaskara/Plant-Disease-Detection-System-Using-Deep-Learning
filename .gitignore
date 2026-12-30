@@ -1,0 +1,24 @@
+# Dataset files
+data/raw/
+data/processed/
+data/pv_temp/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Environment and secrets
+.env
+venv/
+.venv/
+
+# Temporary files
+.DS_Store
+*.egg-info/
+dist/
+build/
+.ipynb_checkpoints/
+
+# Duplicate model backups
+models/backup_original/
+results/backup_original/

@@ -1,0 +1,32 @@
+{
+  "metrics": [
+    "Accuracy",
+    "Precision (Macro)",
+    "Recall (Macro)",
+    "F1-Score (Macro)",
+    "Total Parameters",
+    "Training Time (seconds)"
+  ],
+  "custom_cnn": [
+    0.7300332778702163,
+    0.787282826398578,
+    0.7225515082689309,
+    0.6993692714712353,
+    1321162,
+    2280.96
+  ],
+  "mobilenetv2": [
+    0.7666389351081531,
+    0.774250830057394,
+    0.7396413413247585,
+    0.7081006677347801,
+    2625226,
+    609.5
+  ],
+  "analysis": [
+    "MobileNetV2 achieved higher test accuracy (0.7666) compared to Custom CNN (0.7300), a difference of 0.0366.",
+    "MobileNetV2 achieved higher macro F1-score (0.7081) compared to Custom CNN (0.6994).",
+    "MobileNetV2 has 2,625,226 parameters while Custom CNN has 1,321,162 parameters.",
+    "MobileNetV2 trained faster (609.5s) than Custom CNN (2281.0s)."
+  ]
+}
